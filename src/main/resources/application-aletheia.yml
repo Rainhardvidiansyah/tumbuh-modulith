@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: tumbuh-pintar
+  datasource:
+    url: jdbc:postgresql://aws-0-us-east-2.pooler.supabase.com:5432/postgres
+    username: postgres.ahqsezaopwtkjlrhxtgg
+    password: maulida1010!
+#    pool_mode: transaction
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: none
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+  flyway:
+    enable: true
+    locations: classpath:db/production
+
+server:
+  port: 8123
+
+#  Maulida1010!!!!

@@ -1,0 +1,9 @@
+#spring:
+#  profiles:
+#    active: aletheia
+
+
+#spring:
+#  api-docs:
+#    path: /api-docs
+#mvn spring-boot:run -Dspring-boot.run.profiles=rainhard
